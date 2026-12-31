@@ -3,7 +3,7 @@ import axios from "axios";
 import "./App.css";
  
 // const API = "https://jwt-student-app.onrender.com/api";
-const API = "https://jwt-studentapp.onrender.com/api";
+const API = "https://jwt-studentapp.vercel.app";
  
 function App() {
     const [username, setUsername] = useState("");
